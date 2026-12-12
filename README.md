@@ -19,7 +19,6 @@
     alt="Typing SVG" 
   />
 </p>
-
 ---
 
 ### 👨‍💻 About Me
@@ -30,7 +29,6 @@
 - ✨ Always excited to learn, build, and collaborate on real-world projects
 
 ---
-
 ### 🛠 Tech Stack
 
 #### 🌐 Frontend
